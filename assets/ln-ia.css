@@ -1,0 +1,17 @@
+/* Couche LN-IA indépendante du bundle de référence. */
+:root{--ln-navy:#071b33;--ln-gold:#d4aa57;--ln-paper:#f3f6f8;--ln-ink:#142b44;--color-blue-dark-800:#0c3158;--color-blue-dark-900:#071b33}
+body{font-family:"Segoe UI",Arial,sans-serif;background:var(--ln-paper);color:var(--ln-ink);font-size:16px;line-height:1.6}
+.lnia-mast{background:var(--ln-navy);color:#fff;border-bottom:3px solid var(--ln-gold);display:flex;align-items:center;gap:20px;justify-content:space-between;padding:14px clamp(16px,4vw,60px)}
+.lnia-mast a{display:flex;align-items:center;gap:18px;text-decoration:none;color:white;min-width:0}
+.lnia-mast img{width:94px;height:58px;object-fit:contain;background:#fff;border-radius:5px;padding:4px}
+.lnia-mast b{display:block;font-size:1.25rem;letter-spacing:.08em}.lnia-mast small{display:block;font-size:.75rem;letter-spacing:.1em;color:#f0cc83}
+.lnia-mast button{background:#f0cc83;color:#071b33;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer}.lnia-mast [hidden]{display:none}
+#lnia-state{font-size:.875rem;color:#f0cc83}
+.gradient-sahara,.dark .gradient-sahara,:not(.dark) .gradient-sahara{background:linear-gradient(130deg,#071b33,#0c3158)}
+.gradient-gold{background:linear-gradient(130deg,#d4aa57,#f0cc83);color:#071b33}
+#root h1,#root h2,#root h3{letter-spacing:-.025em;line-height:1.2}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b08740;outline-offset:4px}
+#root button{min-height:44px}#root pre{background:#071b33;color:#fff;border:1px solid #52667a;white-space:pre-wrap;overflow-wrap:anywhere}
+::selection{background:#f0cc83;color:#071b33}
+@media(max-width:600px){.lnia-mast{flex-wrap:wrap;gap:12px}.lnia-mast img{width:72px;height:48px}.lnia-mast small{font-size:.65rem}#lnia-state{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

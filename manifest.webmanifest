@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Atelier Entrepreneur LN-IA — V1",
-  "short_name": "Entrepreneur",
+  "name": "APP-S2O-LN",
+  "short_name": "APP-S2O-LN",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#071a2f",
+  "background_color": "#f3f6f8",
+  "theme_color": "#071b33",
   "icons": [
     {
       "src": "./assets/icons/icon-192.png",

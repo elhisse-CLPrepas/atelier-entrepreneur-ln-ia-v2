@@ -1,31 +1,33 @@
-# Atelier Entrepreneur LN-IA — V1 de référence
+# APP-S2O-LN ? V2 LN-IA
 
-Projet pédagogique repris du contenu public de https://guide-entrepreneurship-ai.vercel.app/ le 30 novembre 2026. Le guide conserve ses contenus français, anglais et arabes, ses journées et ses liens vers les assistants IA. Les ressources publiques sont intégralement locales ; les services externes restent en ligne.
+Application progressive trilingue d'entrepreneuriat, adapt?e au style LN-IA : bleu marine, or, logo et ic?nes du Laboratoire Num?rique IA. Nom demand? conserv? exactement : APP-S2O-LN (lettre O dans S2O).
 
-## Ce qui est conservé
-
-`00-SOURCE-ORIGINALE/site/` contient les octets téléchargés ; `PROVENANCE.json` donne URL, taille et SHA-256. `CONTENU-EDITABLE` conserve les 18 vues et les **90 prompts entièrement dépliés** dans les trois langues, en JSON et Markdown. C’est un build public React, **pas le dépôt source de développement ni un accès à un serveur privé**. L’attribution de la source ne transfère pas ses droits ; vérifier les autorisations avant redistribution publique. Le dossier de travail adapte les chemins, le titre, les icônes et ajoute le manifeste ainsi qu’un service worker isolé.
-
-## Lancer V1
+## D?marrer
 
 ```powershell
 node tools/build.mjs
-python -m http.server 8092 --directory dist
+python -m http.server 8093 --bind 127.0.0.1 --directory dist
 ```
 
-Ouvrir http://localhost:8092/ . Le worker nécessite localhost ou HTTPS. Après sa première activation, couper le réseau et recharger : les journées sont disponibles ; ChatGPT et Gemini demandent une connexion. Le mode hors ligne n’est pas synonyme d’accès hors ligne à ces services.
+Ouvrir http://127.0.0.1:8093/ . Le menu du navigateur permet l'installation lorsqu'elle est disponible ; le bouton Installer appara?t seulement si le navigateur ?met l'?v?nement correspondant. Les services IA externes n?cessitent Internet.
 
-## Préparer V2 par clonage
+## Sources et style
 
-La référence Git `v1.0.0-reference` conserve la première capture adaptée. `v1.0.1-reference` complète l’extraction des prompts et exclut le fichier technique `.nojekyll` du cache. Ces deux références sont conservées. Le dossier frère `atelier-entrepreneur-ln-ia-v2` est un clone distinct, sur `atelier/v2`, à partir de V1 corrigée. Sa base applicative est identique : la correction V2 reste à produire avec le paquet des trois fichiers. Aucun succès lecteur n’est prérempli.
+Le guide provient de https://guide-entrepreneurship-ai.vercel.app/ . Les bundles React compil?s et les contenus FR/EN/AR sont conserv?s. Le d?p?t source React original n'est pas fourni. Les extractions documentaires dans CONTENU-EDITABLE ne pilotent pas le rendu du bundle.
 
-```powershell
-git clone --no-hardlinks atelier-entrepreneur-ln-ia atelier-entrepreneur-ln-ia-v2
-git -C atelier-entrepreneur-ln-ia-v2 switch -c atelier/v2
-```
+Le bandeau est dans index.html, les adaptations dans assets/ln-ia.css et assets/ln-ia.js. assets/ln-ia-palette.css conserve les s?lecteurs du CSS original et adapte sa palette cuivre en or. Le logo fourni est assets/logo-LN-IA.png ; les ic?nes 192/512 en sont d?riv?es avec une marge de s?curit?. Modifier les sources puis reconstruire ; ne pas modifier seulement dist.
 
-Lancer le clone sur un autre port (8093) : chaque installation PWA a sa portée propre. Lire `INSTRUCTIONS.md`, puis `PROMPT-MAITRE.md` et `AGENTS.md`. Comparer les mêmes tâches sur V1 et V2, enregistrer des commits ciblés, conserver les observations réelles. La comparaison utilise `git diff v1.0.1-reference..HEAD` dans le clone. `origin` du clone désigne V1 localement : ne pas pousser vers ce dépôt de référence ; configurer une destination V2 distincte seulement lorsqu’elle est connue.
+## Versionnement ind?pendant
 
-## Périmètre de livraison
+D?p?t : https://github.com/elhisse-CLPrepas/atelier-entrepreneur-ln-ia-v2
+Branche locale de livraison : app-s2o-ln ; branche distante : main.
 
-Ce projet et son clone restent locaux. Aucun déploiement entrepreneur n’est annoncé. Le build publie uniquement les fichiers explicitement listés dans `deployment.json` ; les archives sources et documents de travail restent hors du site.
+Un historique neuf, sans parent V1, conserve une base et des commits cibl?s. Les branches et tags V1 restent locaux ; ne pas les pousser dans ce d?p?t. Le distant source-v1 conserve le chemin du d?p?t V1 local pour r?f?rence : ne pas y pousser.
+
+L'archive 00-SOURCE-ORIGINALE, y compris LISEZ-MOI.md, est conserv?e localement et ignor?e. Elle est absente de tous les commits de cette nouvelle branche et du build. L'attribution ne transf?re pas les droits sur le contenu source.
+
+## Recette et limites
+
+Build et comparaison HTTP de tous les fichiers : R?USSI. Le bundle applicatif est identique ? V1 (SHA-256 compar?). Manifeste standalone, ic?nes et g?n?ration du cache : configur?s. Installation r?elle, rendu mobile, clavier, RTL, activation du worker et rechargement hors connexion : NON TEST? lors de cette adaptation. Aucun essai lecteur ni validation p?dagogique n'est invent?. Le rapport de contr?le pr?c?dent d?crit l'?tat avant adaptation.
+
+Cette livraison synchronise le code sur GitHub. Aucun workflow de d?ploiement ajout?, aucune activation Pages effectu?e. L'URL de publication reste vide jusqu'au mandat de publication.
