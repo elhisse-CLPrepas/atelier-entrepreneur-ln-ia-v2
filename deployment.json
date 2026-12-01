@@ -1,0 +1,15 @@
+{
+  "github": {
+    "url": ""
+  },
+  "cpanel": {
+    "url": ""
+  },
+  "cachePrefix": "lnia-entrepreneur-",
+  "publish": [
+    "index.html",
+    "manifest.webmanifest",
+    "assets",
+    "vite.svg"
+  ]
+}
