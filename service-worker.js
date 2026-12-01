@@ -1,5 +1,5 @@
 /* Generated placeholders are replaced by tools/build.mjs. */
-const VERSION="f274379b1011675f";
+const VERSION="23f17d5e1fc8cdde";
 const PREFIX="lnia-entrepreneur-"+encodeURIComponent(self.registration.scope)+'-';
 const CACHE=PREFIX+VERSION;
 const SHELL=["./assets/icons/favicon.svg","./assets/icons/icon-192.png","./assets/icons/icon-512.png","./assets/index-DEONL0VZ.css","./assets/index-pz0bWmAa.js","./assets/ln-ia-palette.css","./assets/ln-ia.css","./assets/ln-ia.js","./assets/logo-LN-IA.png","./assets/og-cover.png","./assets/og-cover.svg","./assets/pwa-manager.js","./index.html","./manifest.webmanifest","./vite.svg"];

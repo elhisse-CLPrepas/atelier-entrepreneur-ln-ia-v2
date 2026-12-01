@@ -5,7 +5,7 @@ const applyButton=document.getElementById('lnia-apply');
 const versionLabel=document.getElementById('lnia-version');
 let registration,refreshing=false;
 let hadController=!!navigator.serviceWorker?.controller;
-function waiting(){if(registration?.waiting){applyButton.hidden=false;updateStatus.textContent='Nouvelle version téléchargée. Vous pouvez l’appliquer.';return true;}return false;}
+function waiting(){if(registration?.waiting&&navigator.serviceWorker.controller){applyButton.hidden=false;updateStatus.textContent='Nouvelle version téléchargée. Vous pouvez l’appliquer.';return true;}applyButton.hidden=true;return false;}
 function observe(worker){if(!worker)return;worker.addEventListener('statechange',()=>{
   if(worker.state==='installed'){if(!waiting())updateStatus.textContent='Application prête pour une consultation hors connexion.';}
   if(worker.state==='redundant')updateStatus.textContent='Téléchargement interrompu. La version active est conservée ; réessayez.';
