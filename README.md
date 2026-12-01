@@ -30,4 +30,10 @@ L'archive 00-SOURCE-ORIGINALE, y compris LISEZ-MOI.md, est conserv?e localement 
 
 Build et comparaison HTTP de tous les fichiers : R?USSI. Le bundle applicatif est identique ? V1 (SHA-256 compar?). Manifeste standalone, ic?nes et g?n?ration du cache : configur?s. Installation r?elle, rendu mobile, clavier, RTL, activation du worker et rechargement hors connexion : NON TEST? lors de cette adaptation. Aucun essai lecteur ni validation p?dagogique n'est invent?. Le rapport de contr?le pr?c?dent d?crit l'?tat avant adaptation.
 
-Cette livraison synchronise le code sur GitHub. Aucun workflow de d?ploiement ajout?, aucune activation Pages effectu?e. L'URL de publication reste vide jusqu'au mandat de publication.
+Application publi?e sur https://elhisse-clprepas.github.io/atelier-entrepreneur-ln-ia-v2/ . Voir [la preuve Pages et PWA](PREUVE-PAGES-PWA.md) pour les commits, les contr?les et les limites. Le workflow Pages est manuel : un push seul ne publie pas la nouvelle version.
+
+## Actualiser et installer
+
+Ouvrir le site public, attendre la fin de la preparation du cache, puis utiliser Installer ou le menu du navigateur. Pour les changements : Rechercher une mise a jour, attendre le telechargement complet, puis Appliquer et recharger. La version active est affichee. Les donnees locales ne sont pas effacees.
+
+Le worker est genere depuis `tools/service-worker-template.js` ; son interface est `assets/pwa-manager.js`. Apres modification : `node tools/build.mjs`, puis `node --test tools/pwa.test.mjs`, commit, push et lancement manuel du workflow. La mise a jour entre deux versions publiques a ete verifiee dans Edge. Installation reelle et rechargement hors connexion sur appareil restent a tester ; voir la preuve detaillee.
