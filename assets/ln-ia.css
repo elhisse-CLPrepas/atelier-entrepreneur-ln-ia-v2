@@ -15,3 +15,5 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b0
 ::selection{background:#f0cc83;color:#071b33}
 @media(max-width:600px){.lnia-mast{flex-wrap:wrap;gap:12px}.lnia-mast img{width:72px;height:48px}.lnia-mast small{font-size:.65rem}#lnia-state{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.lnia-updates{padding:16px clamp(16px,4vw,60px);background:#fff;border-bottom:1px solid #d9e2e8;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.lnia-updates button{border:1px solid #0c3158;background:#071b33;color:white;padding:9px 14px;border-radius:6px;min-height:44px;cursor:pointer}.lnia-updates button:disabled{opacity:.6;cursor:wait}.lnia-updates [hidden]{display:none}.lnia-updates details{width:100%}.lnia-updates summary{cursor:pointer;color:#0c3158}.lnia-updates p{max-width:80ch;margin:12px 0}.lnia-updates #lnia-version{font-size:.875rem}.lnia-updates #lnia-update-status{flex-basis:100%;color:#142b44}
